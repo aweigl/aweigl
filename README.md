@@ -16,8 +16,6 @@
 
 With **8+ years of professional experience**, I specialize in building modern web applications that are performant, maintainable, and user-friendly. My expertise spans the entire stack, from creating intuitive React interfaces to architecting serverless cloud infrastructure.
 
-Currently crafting scalable solutions at **Ynfinite** in Köln, Germany.
-
 🤖 **I have strong understanding in, and practical experience with agentic AI workflows to boost productivity.**
 
 ---
